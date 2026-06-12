@@ -1,0 +1,110 @@
+#popup-container {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: black;
+  display: none;
+  z-index: 2;
+}
+.page-footer{
+border-top-right-radius: 30px;
+border-top-left-radius: 30px;
+height: 300px;
+z-index: 1;
+}
+
+.footer{
+  padding-bottom: 5px;
+background-color: rgb(32, 32, 32);
+width: 100%;
+border-top-right-radius: 30px;
+border-top-left-radius: 30px;
+margin: 0;
+position: relative;
+text-align: center;
+background-attachment: scroll;
+width: 100%;
+}
+.footer .title{
+border-bottom: 1px solid rgb(140, 140, 141);
+align-items: center;
+justify-content: center;
+height: 30px;
+display: flex;
+height: 70px;
+margin-bottom: 30px;
+
+}
+.footer .title p{
+color: rgb(255, 255, 255);
+z-index: 1000;
+font-size: bold;
+font-size: 25px;
+}
+.footer .footer-img-container{
+display: grid;
+grid-template-columns: 1fr 1fr;
+row-gap: 30px;
+margin-left: 50px;
+margin-right: 40px;
+margin-bottom: 50px;
+}
+.footer .footer-img-container img{
+height: 50px;
+width: 50px;
+margin-bottom: 10px;
+}
+.footer .footer-img-container a{
+text-decoration: none;
+color: rgb(140, 140, 141);
+display: block;
+text-align: center;
+}
+.footer .footer-img-container a p{
+font-size: 15px;
+}
+.footer .footer-img-container .footer-img-one,  .footer .footer-img-container .footer-img-three{
+margin-left: 60px;
+}
+.footer .footer-img-container .footer-img-two,  .footer .footer-img-container .footer-img-four{
+margin-right: 60px;
+}
+.footer .footer-img-container button img{
+  height: 25px;
+  width: 25px;
+}
+.footer .footer-img-container button{
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  background-color: inherit;
+  border: none;
+}
+
+@media (max-width: 360px){
+  .page-wrapper{
+    overflow-x: hidden;
+  }
+  
+  #popup-container{
+   width: 360px;
+  }
+  .footer .footer-img-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    row-gap: 30px;
+    column-gap: 50px;
+    margin-left: 0px;
+    margin-right: 40px;
+    margin-bottom: 50px;
+    }
+}
+@media (min-width: 360px) and (max-width: 499px){
+  #popup-container{
+    width: 360px;
+  }
+}
+
+

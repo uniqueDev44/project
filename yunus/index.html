@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects</title>
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/pop-up.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <style>
+
+      .swiper {
+      width: 42.5%;
+      padding-top: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      }
+
+      .swiper-slide {
+      background-position: center;
+      background-size: cover;
+      width: 160px;
+      border-radius: 10px;
+
+      }
+
+      .swiper-slide img {
+      display: block;
+      width: 100%;
+      height: 160px;
+      border-radius: 10px;
+      }
+      @media (max-width: 1000px){
+      .swiper{
+      top: 130px;
+      width: 70%;
+      left: 110px;
+      display: flex;
+
+      }
+      .swiper-slide {
+        background-position: left;
+        background-size: cover;
+        background-color: rgb(24, 25, 26);
+        margin-right: 130px;
+        width: 80px;
+      }
+      .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 80px;
+        border-radius: 10px;
+        
+      }
+      
+
+    }
+    @media (max-width: 360px){
+      .swiper{
+      top: 130px;
+      width: 60%;
+      left: 0px;
+      display: flex;
+
+      }
+      .swiper-slide {
+        background-position: left;
+        background-size: cover;
+        background-color: rgb(24, 25, 26);
+        margin-right: 0px;
+        width: 80px;
+      }
+      .swiper-slide img {
+        display: block;
+        width: 100%;
+        height: 80px;
+        border-radius: 10px;
+        
+      }
+    }
+    @media (min-width: 360px) and (max-width: 499px){
+      .swiper{
+        width: 60%;
+      }
+    }
+    </style>
+  </head>
+  <body>
+    <div class="page-wrapper">
+      <div class="top-section">
+        <div class="header-container">
+          <div class="header">
+
+            <div class="header-buttons">
+  
+              <div>
+                <img src="images/pc-logo.8dd3339c.png" alt=""
+                class="logo-icon">
+              </div>
+              <div>
+                <a class="connect-button"  href="">Connect Wallet</a>
+              </div>
+              
+              <div class="menu-toggle" onclick="toggleMenu()"><img src="images/icons8-menu.svg" alt=""></div>
+  
+              
+            </div>
+  
+            <ul>
+              
+              <li><a href="#">home</a></li>
+              <li><a href="#">about</a></li>
+              <li><a href="#">sponsor</a></li>
+              <li><a href="#">community</a></li>
+              <li><a href="#">borrow</a></li>
+              <li><a href="#">security</a></li>
+              <li><a href="#">ceritficate</a></li>
+              <li><a href="#">videozone</a></li>
+              
+              
+            </ul>
+          
+          
+          </div>
+        </div>
+        
+        
+        <div class="loop-container">
+          <div id="countdown" class="loop-countdown"></div>
+        </div>
+      
+
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img src="images/img-1.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-2.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-3.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-4.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-5.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-6.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-7.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-8.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-9.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-10.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-11.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-12.jpeg" alt="">
+            </div>
+            <div class="swiper-slide">
+              <img src="images/img-13.jpeg" alt="">
+            </div>
+            
+          
+            
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+
+      <div class="menu-links" id="menuLinks">
+        <a href="#">Home Page</a>
+        <a href="#">About Yunus Loop</a>
+        <a href="#">Originatir Commission</a>
+        <a href="#">yunus loop community</a>
+        <a href="#">Borrowing application</a>
+        <a href="#">Security Audit</a>
+        <a href="#">Security</a>
+      </div>
+      <div class="main-page">
+        
+
+        
+
+        <div class="gif-container">
+          <img src="
+          images/my gif.gif" alt="">
+          <p class="text-container">
+            circulation
+
+          </p>
+          <div class="number-container">
+            <p>25 866 124</p>
+          </div>
+          
+
+        </div>
+        <div class="text-links-container">
+          <div class="text-container">
+            <p><span>Join</span>  Yunus Loop to create a new Web 3.0 economy financial system</p>
+          </div>
+
+          <div class="links-container">
+            <a href="">How to join</a>
+            <a href="">Intro Yunus Loop</a>
+            <a href="">Open source</a>
+          </div>
+        </div>
+
+       
+
+        <div class="bg-map">
+          
+
+            <div class="loop-cal-container">
+
+            
+
+              <div class="title">
+                <h3>Start Circulate</h3>
+                <button>Loop0</button>
+              </div>
+              <div class="account">
+                <p class="bal">Balance</p>
+                <p class="usd">USDT</p>
+              </div>
+              <div class="amount-box">
+                <input type="amount" class="search-box" inputmode="numeric" pattern="[0-9]*"placeholder="Input Amount Here"
+                class="input-box"> <button>Max</button>
+              </div>
+              <p class="duration">Circulate Duration</p>
+              <div class="btns">
+                <button>1Day</button>
+                <button>7Days</button>
+                <button>17Days</button>
+              </div>
+              <div class="date">
+                <p>1Days</p>
+                <p>--USDT</p>
+              </div>
+              <div class="start-btn">
+                <button>Start Circulate</button>
+              </div>
+            </div>
+
+            <div class="map-container">
+              <img src="images/earth.1152537f.png" alt="">
+            </div>
+          </div>
+          
+          <div class="record">
+            <div class="Participant-container">
+              <p class="text">Participant</p>
+              <p class="number">827935</p>
+              <div>
+                <div class="user">
+                  <p>shhsgsffgasfgfgayuwywwyw</p>
+                  <button>Enter</button>
+                </div>
+                <div class="user">
+                  <p>shhsgsffgasfgfgasffddjddjfhfh</p>
+                  <button>Enter</button>
+                </div>
+                <div class="user">
+                  <p>shhsgsffgasfgfgasffdkjdjddj</p>
+                  <button>Enter</button>
+                </div>
+                <div class="user remove">
+                  <p>shhsgsffgasfgfgasfjdeeueuf</p>
+                  <button>Enter</button>
+                </div>
+              </div>
+            </div>
+
+            <div class="join-container">
+              <div class="link">
+                <p>Share Link</p>
+                <button>access</button>
+              </div>
+              <p class="info">Become a part of the community</p>
+              <button class="btn">
+                <img src="images/share.png" alt="">
+                share
+              </button>
+            </div>
+          </div>
+          
+          
+        </div>
+
+        <div class="info-container">
+            <h1>The New Opportunities Blockchain and Smart Contracts Bring to the World</h1>
+
+          <p>DeFi, brought about by decentralized blockchain and open and transparent smart contracts, is a revolutionary technological change for finance, which achieves decentralized, open and transparent finance, and efficient operation, while having security far beyond that of traditional finance</p>
+        </div>
+
+        <div class="service-container">
+          <div class="autonomy-container">
+            <img src="images/autnomy.webp" alt="">
+            <h3>Autonomy</h3>
+            <p>The YUNUS LOOP DEFI ecosystem is built around the technology of smart contracts and NFTs, which are completely autonomous and exclude the influence of the human factor.</p>
+ 
+         </div>
+         <div class="autonomy-buttons">
+           <button>Autonomy</button>
+           <button>Unchanging conditions</button>
+           <button>Transparency</button>
+           <button>Full automation</button>
+           <button>Decentralization</button>
+           <button>100% online</button>
+         </div>
+        </div>
+        
+        <h1 class="walfare">Welfare area</h1>
+
+        <div class="alliance-box">
+          <div class="inner-alliance">
+            <h2>Entrepreneurial Alliance</h2>
+            <button><a href="">Check details</a></button>
+          </div>
+        </div>
+
+          <h1 class="faq-title">FAQ</h1>
+
+         <div class="faq">
+            <h3 class="faq-question">What is Yunus Loop DeFi? <img src="images/download (1).png" alt=""></h3>
+            <div class="faq-content">
+              <p>Yunus Loop DeFi is a "lending smart contract developed on the blockchain" which is a money market lending protocol based on the TRON/Ethereum network. Anyone can offer or lend cryptocurrencies with zero risk, and Yunus Loop smart contract protocol automatically aggregates short-term borrowers and lenders in need to decentralize the flow of funds to generate lending agreement orders. Realize multiple blockchain lending behaviors, and the whole process is carried out by blockchain technology. Without the intervention of centralized institutions, lending and borrowing between users is carried out through smart contracts, which is quicker to achieve and less costly, resulting in higher relative returns.</p>
+            </div>
+            <h3 class="faq-question">How does Yunus Loop make money? <img src="images/download (1).png" alt=""></h3>
+            <div class="faq-content">
+              <p>Yunus Loop meets market demand through blockchain smart loan contract protocol, allowing short-term borrowers and lenders in need to diversify capital flow, so that participants can gain benefits. For example, user A has short-term capital needs. User A initiates a short-term loan order through the Yunus Loop smart contract and pays the corresponding fund supply dividend of 1.5% according to the loan agreement and pledges the corresponding cryptocurrency assets. User B participates in circulation through Yunus Loop smart contract and contributes to loan circulation. Yunus Loop smart contract will automatically match and allocate user A's loan order amount to User B for fund supply circulation. Match the loan relationship between user A and user B to form and generate the loan agreement order (when the amount of user B participating in circulation cannot meet User A's loan demand, the smart contract will automatically match multiple order combinations to complete user A's loan order); When the loan order ends, the Yunus Loop smart contract will automatically allocate 0.7% of the 1.5% fund supply dividend paid by user A to User B as the fund supply circulation income, and the remaining 0.8% investment dividend will be automatically distributed to the initiator as the 21st generation sharing reward.</p>
+            </div>
+            <h3 class="faq-question">How does Yunus Loop work? <img src="images/download (1).png" alt=""></h3>
+            <div class="faq-content">
+              <p>Yunus Loop DeFi intelligent lending contract uses the world's most advanced broadcast technology and the most secure intelligent contract technology to gather the funds of distributors in the way of working capital. The bonus pool calculated by the algorithm with the proportion of dividends will interact with the funds of distributors and the order agreement of borrowers through intelligent contracts. The Yunus Loop smart contract lending protocol sends the peer-to-peer distributed funds of circulation participants to the wallet protocol address of the borrower to ensure that the funds of circulation participants realize zero risk loss. When the market user initiates a loan order in the Yunus Loop smart contract, the smart contract will generate 100 anonymous supervisory nodes, which together generate two supervisory private keys, and the contract will automatically assign the transaction order between the distributor and the borrower. By using the multi-signature technology, two private keys and the borrower can jointly create the multi-signature loan contract, so as to carry out the peer-to-peer financial behaviors safely. The whole process of automatic management of the smart contract is implemented. The whole technical infrastructure is built on the operation of the untampered smart contract, which runs independently. No need to withdraw money, income on the chain automatically go into the wallet.</p>
+            </div>
+            <h3 class="faq-question">How secure is Yunus Loop? <img src="images/download (1).png" alt=""></h3>
+            <div class="faq-content">
+              <p>Yunus Loop Defi's mission is to provide the highest level of security to its users. The entire mode of operation behind it is based on an infinitely running stand-alone program, where no one, not even the creator, can control its operation and all transactions are executed peer-to-peer, from one individual wallet to another or multiple wallets. There is no need to "exit" because there is nothing to exit. The funds are already in your wallet and no one can tamper with it, not even the founders and developers, because smart contracts are inherently irreversible. the Yunus Loop Defi smart contract secures the private key and verifies every transaction. In short, smart contracts provide security, a simple and easy to use experience, and give you full control over your assets, so you are free to enjoy all the conveniences of decentralized finance and Yunus Loop DeFi will work as long as the internet exists.</p>
+            </div>
+            <h3 class="faq-question">How do I get Yunus Loop share rewards? <img src="images/download (1).png" alt=""></h3>
+            <div class="faq-content">
+              <p>At Yunus Loop Defi, the profits from your sharing commissions come from your partners. The moment you join the Yunus Loop smart contract, the smart contract creates a unique personal link for you, and when your partners join Yunus Loop using your share link, they will be forever linked to you as your downline partners. All personal partners that you invite will be assigned to you forever and cannot be changed because the data is recorded in the blockchain. In addition, your referral link remains unchanged and you cannot change your upline partners. When your partner's participation in the Yunus Loop ends at the end of the circulation cycle, the smart contract will automatically allocate the corresponding percentage of the sharing reward to your wallet.</p>
+            </div>
+          </div>
+
+          <h1 class="partners-title">Partners</h1>
+          <div class="partners-btn">
+            <button><a href=""><img src="images/link-item-icon1.dd13f2d0.webp" alt=""></a><p>COINBASE</p>
+            </button>
+            <button><a href=""><img src="images/link-item-icon2.6e202f18.webp" alt=""></a><p>METAMASK</p>
+            </button>
+            <button><a href=""><img src="images/link-item-icon3.eeaea309.webp" alt=""></a><p>TRONLINK</p>
+            </button>
+            <button><a href=""><img src="images/link-item-icon4.c78349c1.webp" alt=""></a><p>TOKENPOCKET</p>
+            </button>
+            <button><a href=""><img src="images/link-item-icon5.a189208c.webp" alt=""></a><p>HUOBI</p></button>
+            <button><a href=""><img src="images/link-item-icon6.6544cbb5.webp" alt=""></a><p>CRYPTO.COM</p></button>
+          </div>
+      </div> 
+      <div>
+        <div class="bottom-section">
+          <div class="yunus-copy">
+            <img src="images/logo-touming.ee1b60bc.webp" alt="">
+            <p>&copy All Rights Reserved</p>
+          </div>
+
+          <div class="telegram-groups">
+            <div class="groups">
+              <a href=""><img src="images/telegram.webp" alt=""></a>
+             <p>Telegram Groups</p>
+            </div>
+
+            <div class="groups">
+              <a href=""><img src="images/telegram.webp" alt=""></a>
+             <p>Telegram Groups</p>
+            </div>
+
+          </div>
+
+          <div class="english-flag">
+            <img src="images/english.png" alt="">
+            <p>English</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="txt-btn"><a href="">
+      <img src="images/download.webp" alt="" draggable="false">Chat</a>
+    </div>
+  </div>
+  
+
+  <div class="page-footer" id="popup-container">
+    <div class="footer">
+      <div class="title"><p>Connect Wallet</p></div>
+
+      <div class="footer-img-container">
+        <div class="footer-img-one">
+          <a href="">
+            <img src="images/COINBASE.2427235f.svg" alt="">
+            <p>COINBASE</p>
+          </a>
+        </div>
+
+        <div class="footer-img-two">
+          <a href="">
+            <img src="images/METAMASK.f8890bd6.svg" alt="">
+            <p>METAMASK</p>
+          </a>
+        </div>
+
+        <div class="footer-img-three">
+          <a href="">
+            <img src="images/tronLink.3f95f51a.png" alt="">
+            <p>TRONLINK</p>
+          </a>
+        </div>
+
+        <div class="footer-img-four">
+          <a href="">
+            <img src="images/trustWallet.dbf8e502.svg" alt="">
+            <p>TRUSTWALLET</p>
+          </a>
+        </div>
+        
+        
+        <button onclick="
+        closePopup()
+        "><img src="images/x-icon-removebg-preview.png" alt=""></button>
+      
+      </div>
+    </div>
+    
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <script>
+    let swiper = new Swiper(".mySwiper", {
+    effect: "coverflow",
+    grabCursor: true,
+    centeredSlides: true,
+    slidesPerView: "auto",
+    coverflowEffect: {
+      rotate: 13,
+      stretch: 0,
+      depth: 300,
+      modifier: 1,
+      slideShadows: true,
+    },
+    loop: true,
+    autoplay: true,
+    });
+  </script>
+  <script src="scripts/index.js">
+    
+  </script>
+
+
+  </body>
+</html>

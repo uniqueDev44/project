@@ -1,0 +1,175 @@
+.header-container{
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 90px;
+  background-color: rgb(32, 32, 32);
+  z-index: 20;
+}
+
+.header{
+  display: flex;
+  align-items: center;
+  justify-items: center;
+  font-size: 18px;
+ 
+  width: 100%;
+  position: relative;
+}
+
+
+.header .header-buttons .logo-icon{
+  height: 60px; 
+  margin-right: 20px;
+}
+
+
+.header ul li {
+  display: inline-block;
+}
+
+.header ul li a{
+  text-decoration: none;
+  color: grey;
+  text-transform: capitalize;
+  font-size: 16px;
+  display: block;
+  padding: 11px;
+ 
+}
+.header .header-buttons .connect-button{
+ background-color: #732ff3;
+ text-decoration: none;
+ color: rgb(255, 255, 255);
+ padding: 6px 9px;
+ font-size: 12px;
+ font-weight: bold;
+ border-radius: 30px;
+ display: none;
+}
+
+.header .header-buttons .menu-toggle{
+  height: 23px;
+  margin-right: 10px;
+  display: none;
+}
+
+.menu-links {
+  display: none;
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 50px;
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+  background-color: rgba(0, 0, 0, 0.9);
+  
+}
+
+.menu-links a {
+  display: block;
+  padding: 20px 15px;
+  text-decoration: none;
+  color: rgb(112, 110, 110);
+  float: left;
+  width: 100%;
+  font-family: arial;
+  font-size: 15px;
+}
+
+.menu-toggle {
+  display: block;
+  cursor: pointer;
+  width: fit-content;
+  background-color: #242020;
+  transition: background-color 0.3s ease;
+}
+
+.menu-toggle img{
+  height: 25px;
+}
+
+
+@media (max-width: 1000px){
+
+  .header{
+    display: flex;
+    flex-grow: 1;
+    margin-left: 10px;
+    justify-content: space-between;
+    position: fixed;
+    z-index: 10;
+    left: -13px;
+    right: 0;
+    top: -13px;
+    height: 60px;
+    background-color: #242020;
+   }
+   .header .header-buttons .logo-icon{
+     height: 40px;
+     margin-left: 10px;
+   }
+ 
+   .header ul li a{
+    margin-top: 0;
+    display: none; 
+   }
+   .header-buttons{
+     display: flex;
+     align-items: center;
+     justify-content: space-between;
+     justify-items: center;
+     vertical-align: top;
+     width: 100%;
+   }
+   .header .header-buttons .connect-button{
+     margin-right: 50px;
+     
+   }
+   .header .header-buttons .menu-toggle{
+     margin-right: -5px;
+     
+   }
+ 
+   .header .header-buttons .connect-button, 
+   .header .header-buttons .menu-toggle{
+    display: flex;
+    flex-shrink: 1;
+    
+   }
+}
+@media (max-width: 360px){
+  .header{
+    width: 360px;
+    position: fixed;
+    left: 0;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    overflow: hidden;
+  }
+  .header-container{
+    position: fixed;
+    z-index: 1000;
+    width: 360px;
+    overflow: hidden;
+  }
+
+}
+@media (min-width: 110px) and (max-width: 360px){
+  .header{
+    width: 360px;
+  } 
+  .header-container{
+    width: 360px;
+  }
+}
+@media (min-width: 360px) and (max-width: 499px){
+  .header{
+    max-width: 360px;
+  }
+  .header-container{
+    max-width: 360px;
+  }
+}

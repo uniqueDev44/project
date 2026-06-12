@@ -1,0 +1,27 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: rgb(24, 25, 26); 
+  overflow-x: hidden; 
+}
+
+.page-wrapper{
+  display: block;
+  position: relative;
+  align-items: first baseline;
+
+  
+}
+
+.main-page{
+ max-height: 50%;
+
+}
+.top-section{
+  max-height: 50%;
+}
+
