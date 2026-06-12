@@ -42,11 +42,11 @@ const targetDate = new Date("2024-09-19T00:00:00").getTime();
 countdown(targetDate);
 
 document.addEventListener('DOMContentLoaded', function () {
-  var faqQuestions = document.querySelectorAll('.faq-question');
+  const faqQuestions = document.querySelectorAll('.faq-question');
 
   faqQuestions.forEach(function (question) {
       question.addEventListener('click', function () {
-          var content = this.nextElementSibling;
+          const content = this.nextElementSibling;
           this.classList.toggle('open');
           if (content.style.display === 'block') {
               content.style.display = 'none';
